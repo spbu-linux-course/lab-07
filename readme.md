@@ -75,7 +75,7 @@ TODO: пример использования
 затем для каждого **блочного и обычного** файла в этой директории выводит информацию о количестве и типе **первичных** разделов в следующем виде (см. пример):
 
 ```
-$ ./2.sh /dev
+$ ./solution.sh /dev
 /dev/sda has 2 partitions with types: Linux, Linux swap
 /dev/sda1 has no MBR
 /dev/sda2 has no MBR
